@@ -71,7 +71,6 @@ st.file_uploader("Upload a Photo")
 
 # COLOR PICKER
 st.color_picker("Choose your Favorite Color")
-
 # FOOTER
 st.divider()
 st.caption("Created by Aparece Isabelle L. using Streamlit.")
