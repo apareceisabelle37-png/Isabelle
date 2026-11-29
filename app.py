@@ -16,7 +16,6 @@ st.latex(r'''a + ar^1 + qr^2 + ar^3''')
 # IMAGE
 # Replace sample.jpg with your uploaded image filename
 # after uploading the image to GitHub.
- File "/mount/src/isabelle/app.py", line 19
    st.image("Messenger_creation_06708952-FAE5-49B3-B400-CB4E85118FBA.jpeg", caption="My Image")
   ^
 
